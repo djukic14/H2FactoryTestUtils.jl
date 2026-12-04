@@ -1,6 +1,6 @@
 name = "H2FactoryTestUtils"
 uuid = "a0fc436c-bff3-4a55-806a-7ba6bb3cc4e6"
-version = "0.1.0"
+version = "0.1.1"
 authors = ["djukic14 <danijel.jukic14@gmail.com> and contributors"]
 
 [deps]
@@ -21,7 +21,7 @@ Aqua = "0.8, =0.8.16"
 BEAST = "2.9"
 CompScienceMeshes = "0.11, 0.12, 1.1"
 FFTW = "1"
-H2Factory = "0.1"
+H2Factory = "0.1, 0.2"
 H2Trees = "0.4"
 JuliaFormatter = "2"
 LinearAlgebra = "1"
